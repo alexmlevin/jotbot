@@ -10,17 +10,19 @@ export const KINDS = {
   ballpoint: { label: 'Ballpoint', speed: 30, down: 28, texture: 'ink' },
 };
 
+// Alex's actual rack (Dec 2026). He has most of these in many colors —
+// duplicate an entry in the Pen rack and change the color.
 export const DEFAULT_PENS = [
-  { id: 'micron-005', name: 'Micron 005 Black', kind: 'fineliner', color: '#1b1b1f', width: 0.2 },
-  { id: 'micron-05', name: 'Micron 05 Black', kind: 'fineliner', color: '#141418', width: 0.45 },
-  { id: 'sharpie-fine', name: 'Sharpie Fine Black', kind: 'marker', color: '#111111', width: 0.9 },
-  { id: 'stabilo-red', name: 'Stabilo 88 Red', kind: 'fineliner', color: '#d6332f', width: 0.4 },
-  { id: 'stabilo-blue', name: 'Stabilo 88 Ultramarine', kind: 'fineliner', color: '#2843a8', width: 0.4 },
-  { id: 'stabilo-teal', name: 'Stabilo 88 Turquoise', kind: 'fineliner', color: '#0d8f8a', width: 0.4 },
-  { id: 'gelly-gold', name: 'Gelly Roll Gold', kind: 'gel', color: '#c9a24a', width: 0.5 },
-  { id: 'gelly-white', name: 'Gelly Roll White', kind: 'gel', color: '#f4f1ea', width: 0.5 },
-  { id: 'pencil-2b', name: 'Staedtler 2B Pencil', kind: 'pencil', color: '#5d5f63', width: 0.35 },
-  { id: 'brush-black', name: 'Pentel Brush Pen', kind: 'brush', color: '#121212', width: 1.4 },
+  { id: 'micron-01', name: 'Sakura Pigma Micron 01', kind: 'fineliner', color: '#141418', width: 0.25 },
+  { id: 'sharpie-fine-lilac', name: 'Sharpie Fine Point Lilac', kind: 'marker', color: '#b48fd6', width: 0.9 },
+  { id: 'prisma-fine-silver', name: 'Prismacolor Premier Fine Line Metallic Silver', kind: 'gel', color: '#a9adb3', width: 0.5 },
+  { id: 'pilot-gold', name: 'Pilot Gold Marker (medium, paint)', kind: 'marker', color: '#c9a24a', width: 1.6 },
+  { id: 'prisma-dual-black-fine', name: 'Prismacolor Premier Dual Black (fine tip)', kind: 'marker', color: '#151515', width: 0.7 },
+  { id: 'prisma-dual-black-broad', name: 'Prismacolor Premier Dual Black (broad chisel)', kind: 'marker', color: '#151515', width: 3 },
+  { id: 'ohuhu-fine', name: 'Ohuhu Art Marker (fine tip)', kind: 'marker', color: '#3a6fd8', width: 0.8 },
+  { id: 'chartpak-cool-gray', name: 'Chartpak AD Cool Gray (chisel)', kind: 'marker', color: '#9aa0a6', width: 3.5 },
+  { id: 'tombow-abt-850', name: 'Tombow ABT 850 (brush)', kind: 'brush', color: '#efc7a8', width: 1.5 },
+  { id: 'tombow-abt-850-fine', name: 'Tombow ABT 850 (bullet tip)', kind: 'marker', color: '#efc7a8', width: 0.8 },
 ];
 
 export const PAPERS = {
